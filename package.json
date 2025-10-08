@@ -1,0 +1,61 @@
+{
+  "name": "webvideomaker",
+  "version": "1.0.0",
+  "description": "Herramienta automatizada para generar videos ultra-fluidos de navegación web con marca de agua personalizada",
+  "main": "src/index.js",
+  "bin": {
+    "webvideomaker": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "generate": "node src/generator.js",
+    "install-global": "npm link",
+    "uninstall-global": "npm unlink"
+  },
+  "keywords": [
+    "walkthrough",
+    "automation", 
+    "video",
+    "puppeteer",
+    "ffmpeg",
+    "web-scraping",
+    "screen-recording",
+    "linux",
+    "video-generator",
+    "watermark"
+  ],
+  "author": {
+    "name": "Ignacio Aranda",
+    "email": "ignacio@webvideomaker.dev",
+    "url": "https://github.com/Ignacio-Aranda"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ignacio-Aranda/webvideomaker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ignacio-Aranda/webvideomaker/issues"
+  },
+  "homepage": "https://github.com/Ignacio-Aranda/webvideomaker#readme",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "puppeteer": "^21.3.8",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "fs-extra": "^11.1.1",
+    "path": "^0.12.7",
+    "sharp": "^0.32.6",
+    "jimp": "^0.22.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0"
+  }
+}

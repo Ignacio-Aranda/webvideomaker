@@ -1,0 +1,15 @@
+{
+  "name": "Ejemplo Simple",
+  "url": "https://example.com",
+  "description": "Configuración de ejemplo básica para WebVideoMaker",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "settings": {
+    "screenshotDelay": 1800,
+    "maxDuration": 15,
+    "skipAnimations": false,
+    "quality": "medium"
+  }
+}
